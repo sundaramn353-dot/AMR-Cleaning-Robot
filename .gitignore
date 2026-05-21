@@ -1,4 +1,6 @@
-build/
-install/
-log/
+diff_drive_ws/build/
+diff_drive_ws/install/
+diff_drive_ws/log/
+*.AppImage
 *.zip
+.vscode/
